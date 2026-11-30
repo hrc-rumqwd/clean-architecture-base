@@ -5,7 +5,7 @@ pipeline {
         docker {
             image 'mcr.microsoft.com/dotnet/sdk:8.0'
             // Approve write permission in tmp folder for Nuget cache (permission denied error)
-            args 'e Home=/tmp'
+            args '-e Home=/tmp'
         }
     }
 
