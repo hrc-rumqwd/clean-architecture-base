@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: clean-architecture-template
+spec:
+  replicas: 2 # always maintain 2 replica for the app
+  selector:
+    matchLabels:
+      app: clean-architecture-template-app
+    template:
+      metadata:
+        labels:
+          app: clean-architecture-template-app
+      spec:
+        containers:
+        - name: clean-architecture-template
+          image: rumnettool/clean-architecture-template:1.0 # Image has been pushed
+          ports:
+          - containerPort: 8080

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/BaseCleanArchitecture.Application/BaseCleanArchitecture.Application.csproj" />
+  <Project Path="src/BaseCleanArchitecture.Domain/BaseCleanArchitecture.Domain.csproj" />
+  <Project Path="src/BaseCleanArchitecture.Infrastructure/BaseCleanArchitecture.Infrastructure.csproj" />
+  <Project Path="src/BaseCleanArchitecture.Api/BaseCleanArchitecture.Api.csproj" />
+</Solution>

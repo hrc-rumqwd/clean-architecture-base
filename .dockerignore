@@ -1,0 +1,11 @@
+# Skip all bin and obj directories in entire app directories
+**/bin/
+**/obj/
+
+.git/
+.gitignore
+.vs/
+.vscode/
+.idea/
+Dockerfile*
+docker-compose*
