@@ -4,7 +4,7 @@ pipeline {
     environment {
         DOTNET_CLI_TELEMETRY_OPTOUT = 'true'
         DOTNET_NOLOGO = 'true',
-        IMAGE_NAME = 'my-clean-architecture:latest'
+        IMAGE_NAME = 'my-clean-architecture:latest',
         APP_NAME = 'my-clean-architecture-app'
     }
 
