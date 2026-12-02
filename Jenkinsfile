@@ -72,7 +72,7 @@ pipeline {
         stage('Run an instance of built image') {
             steps {
                 sh """
-                    docker run -d \ 
+                    docker run -d \
                     --name ${APP_NAME} \
                     -p 8080:8080 ${IMAGE_NAME} \
                     -e ASPNEZTCORE_ENVIRONMENT=Production
