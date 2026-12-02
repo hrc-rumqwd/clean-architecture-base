@@ -75,7 +75,7 @@ pipeline {
                     docker run -d \
                     --name ${APP_NAME} \
                     -p 5000:8080 ${IMAGE_NAME} \
-                    -e ASPNEZTCORE_ENVIRONMENT=Production
+                    -e ASPNEZTCORE_ENVIRONMENT=Production \
                     --restart unless-stopped \
                     ${IMAGE_NAME}
                 """
