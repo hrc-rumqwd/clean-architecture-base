@@ -76,7 +76,7 @@ pipeline {
                     --name ${APP_NAME} \
                     -p 5000:8080 ${IMAGE_NAME} \
                     -e ASPNEZTCORE_ENVIRONMENT=Production
-                    --restart unless-stopped
+                    --restart unless-stopped \
                     ${IMAGE_NAME}
                 """
 
