@@ -10,7 +10,7 @@ pipeline {
         stage('Build & Test .NET') {
             agent {
                 docker {
-                    image 'mcr.microsoft.com/dotnet/sdk:8.0'
+                    image 'mcr.microsoft.com/dotnet/sdk:10.0'
                     args '-e HOME=/tmp'
                     // Dùng chung thư mục workspace với node chính để không phải clone lại code
                     reuseNode true
